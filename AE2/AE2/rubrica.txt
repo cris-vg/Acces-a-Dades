@@ -1,0 +1,2 @@
+100;80;60;40;20;0
+Perfecto;Bien;Falta Poco;Falta Mucho;Todo Mal;Expulsado
