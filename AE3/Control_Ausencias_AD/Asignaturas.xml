@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Asignaturas>
+    <Asignatura id="1">
+        <Nombre>Informatica</Nombre>
+        <Curso>Primero</Curso>
+        <Horas>120</Horas>
+        <Profesor>Salva</Profesor>
+    </Asignatura>
+</Asignaturas>

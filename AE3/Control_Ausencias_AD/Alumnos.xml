@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Alumnos>
+    <Alumno id="1">
+        <Nombre>Marcos Pérez Alonso</Nombre>
+        <Dni>12345678C</Dni>
+        <FechaNacimiento>2002-12-05</FechaNacimiento>
+        <CorreoTutor1>pppp@gmail.com</CorreoTutor1>
+        <CorreoTutor2>mmmm@gmail.com</CorreoTutor2>
+        <NombreTutor1>Pedro Pérez</NombreTutor1>
+        <NombreTutor2>Maria Alonso</NombreTutor2>
+    </Alumno>
+    <Alumno id="3">
+        <Nombre>Ignacio Escribá López</Nombre>
+        <Dni>23456789J</Dni>
+        <FechaNacimiento>2002-05-22</FechaNacimiento>
+        <CorreoTutor1>Ignacio@gmail.com</CorreoTutor1>
+        <CorreoTutor2>matilda@gmail.com</CorreoTutor2>
+        <NombreTutor1>Ignatico Escribá</NombreTutor1>
+        <NombreTutor2>Matilda López</NombreTutor2>
+    </Alumno>
+    <Alumno id="4">
+        <Nombre>Jesus Villalba Más</Nombre>
+        <Dni>34567890M</Dni>
+        <FechaNacimiento>2002-05-06</FechaNacimiento>
+        <CorreoTutor1>jesus@gmail.com</CorreoTutor1>
+        <CorreoTutor2>marta@gmail.com</CorreoTutor2>
+        <NombreTutor1>Jesus Villaba</NombreTutor1>
+        <NombreTutor2>Marta Más</NombreTutor2>
+    </Alumno>
+</Alumnos>

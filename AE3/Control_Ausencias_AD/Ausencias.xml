@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Ausencias>
+    <Ausencia id="1">
+        <FechaHora>29-10-2025 (21:07)</FechaHora>
+        <Asignatura>Informatica</Asignatura>
+        <Alumno>Marcos Pérez Alonso</Alumno>
+        <Justificada>No</Justificada>
+        <Tipo>Retardo</Tipo>
+        <Curso>Primero</Curso>
+    </Ausencia>
+    <Ausencia id="2">
+        <FechaHora>29-10-2025 (21:07)</FechaHora>
+        <Asignatura>Informatica</Asignatura>
+        <Alumno>Marcos Pérez Alonso</Alumno>
+        <Justificada>No</Justificada>
+        <Tipo>Retardo</Tipo>
+        <Curso>Primero</Curso>
+    </Ausencia>
+    <Ausencia id="3">
+        <FechaHora>30-10-2025 (21:43)</FechaHora>
+        <Asignatura>Informatica</Asignatura>
+        <Alumno>Marcos Pérez Alonso</Alumno>
+        <Justificada>No</Justificada>
+        <Tipo>Personal</Tipo>
+        <Curso>Primero</Curso>
+    </Ausencia>
+</Ausencias>
