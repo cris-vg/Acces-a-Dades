@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.LoginController" prefWidth="600" prefHeight="400">
+    <children>
+        <VBox alignment="CENTER" spacing="10" layoutX="20" layoutY="20" prefWidth="440" prefHeight="240">
+            <Label text="Fichador - Introduce tarjeta y PIN" style="-fx-font-size:16px; -fx-font-weight:bold;"/>
+            <GridPane hgap="10" vgap="10">
+                <columnConstraints>
+                    <ColumnConstraints halignment="RIGHT" prefWidth="100"/>
+                    <ColumnConstraints prefWidth="220"/>
+                </columnConstraints>
+                <rowConstraints>
+                    <RowConstraints prefHeight="30"/>
+                    <RowConstraints prefHeight="30"/>
+                </rowConstraints>
+
+                <Label text="Tarjeta:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <TextField fx:id="tfTarjeta" promptText="ej. 1001" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                <Label text="PIN:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <PasswordField fx:id="pfPin" promptText="PIN" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+            </GridPane>
+
+            <HBox spacing="8" alignment="CENTER">
+                <Button text="Fichar" onAction="#onFichar"/>
+                <Button text="Registro Trabajadores" onAction="#onOpenRegistro"/>
+                <Button text="Horario" onAction="#onOpenHorario"/>
+                <Button text="Gráficos" onAction="#onOpenGraficos"/>
+                <Button text="Test Tarjeta" onAction="#testTarjeta" />
+            </HBox>
+
+            <Label fx:id="lblStatus" wrapText="true" text="" />
+        </VBox>
+    </children>
+</AnchorPane>

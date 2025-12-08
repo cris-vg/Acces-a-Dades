@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.GraficosController" prefWidth="800" prefHeight="480">
+    <children>
+        <VBox spacing="8" layoutX="10" layoutY="10" prefWidth="780" prefHeight="460">
+            <Label text="Gráficos - Estadísticas" style="-fx-font-size:16px; -fx-font-weight:bold;"/>
+            <HBox spacing="12">
+                <Button text="Generar (mes actual)" onAction="#onGenerar"/>
+                <Label text="Mes:"/>
+                <DatePicker fx:id="dpMes" showWeekNumbers="false"/>
+            </HBox>
+
+            <BarChart fx:id="barChart" title="Entradas antes/después de 08:00" prefHeight="250">
+                <xAxis>
+                    <CategoryAxis label="Categoría"/>
+                </xAxis>
+                <yAxis>
+                    <NumberAxis label="Empleados"/>
+                </yAxis>
+            </BarChart>
+
+            <Label fx:id="lblAvg" />
+        </VBox>
+    </children>
+</AnchorPane>
