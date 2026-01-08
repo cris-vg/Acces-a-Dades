@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.chart.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="app.PrincipalController"
+            style="-fx-padding: 10;">
+
+  <top>
+    <VBox spacing="10" >
+      <Label text="🏪 Sistema de Gestión de Garantías - Tienda de Electrodomésticos"
+             style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+
+      <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="🔍 Buscar cliente:"/>
+        <TextField fx:id="txtBuscarCliente" promptText="Nombre del cliente"
+                   prefWidth="200"/>
+
+        <Label text="📅 Desde:"/>
+        <DatePicker fx:id="datePickerDesde" prefWidth="120"/>
+
+        <Label text="📅 Hasta:"/>
+        <DatePicker fx:id="datePickerHasta" prefWidth="120"/>
+
+        <Separator orientation="VERTICAL" prefHeight="30"/>
+
+        <Button text="🔄 Refrescar" onAction="#refrescar"
+                style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold;"/>
+        <Button text="📊 Ver Garantías" onAction="#verTodasGarantias"
+                style="-fx-background-color: #9b59b6; -fx-text-fill: white; -fx-font-weight: bold;"/>
+        <Button text="⚙️ Gestionar Estados" onAction="#abrirGestionEstados"
+                style="-fx-background-color: #8e44ad; -fx-text-fill: white; -fx-font-weight: bold;"/>
+        <Button text="🔌 Probar Conexión" onAction="#probarConexion"
+                style="-fx-background-color: #f39c12; -fx-text-fill: white; -fx-font-weight: bold;"/>
+        <Button text="❌ Salir" onAction="#cerrarAplicacion"
+                style="-fx-background-color: #e74c3c; -fx-text-fill: white; -fx-font-weight: bold;"/>
+      </HBox>
+    </VBox>
+  </top>
+
+  <center>
+    <SplitPane dividerPositions="0.7" style="-fx-padding: 10 0 0 0;">
+
+      <!-- Panel izquierdo: Facturas -->
+      <VBox spacing="5">
+        <Label text="📋 Facturas de Venta (Doble clic para crear garantía)"
+               style="-fx-font-weight: bold; -fx-font-size: 14px;"/>
+        <TableView fx:id="tablaFacturas" prefHeight="400">
+          <columns>
+            <TableColumn fx:id="colNumero" text="N° Factura" prefWidth="150"/>
+            <TableColumn fx:id="colCliente" text="Cliente" prefWidth="250"/>
+            <TableColumn fx:id="colFecha" text="Fecha" prefWidth="150"/>
+          </columns>
+          <!-- placeholder DEBE ir DESPUÉS de columns -->
+          <placeholder>
+            <Label text="Cargando facturas desde Odoo..."/>
+          </placeholder>
+        </TableView>
+        <HBox spacing="5" alignment="CENTER_LEFT">
+          <Label text="👆 Seleccione una factura y haga doble clic para crear garantía"
+                 style="-fx-font-style: italic; -fx-text-fill: #7f8c8d;"/>
+        </HBox>
+      </VBox>
+
+      <!-- Panel derecho: Dashboard -->
+      <VBox spacing="15" style="-fx-padding: 0 0 0 10;">
+        <Label text="📈 Dashboard de Garantías"
+               style="-fx-font-weight: bold; -fx-font-size: 14px;"/>
+
+        <!-- Para PieChart, el placeholder es diferente -->
+        <PieChart fx:id="pieChartEstados" prefHeight="300">
+          <title>Garantías por Estado</title>
+        </PieChart>
+
+        <VBox spacing="5" style="-fx-padding: 10; -fx-background-color: #f8f9fa; -fx-border-color: #ddd; -fx-border-radius: 5;">
+          <Label text="💡 Información:" style="-fx-font-weight: bold;"/>
+          <Label text="1. Las garantías se guardan en MongoDB" wrapText="true"/>
+          <Label text="2. Los comentarios se registran en Odoo" wrapText="true"/>
+          <Label text="3. Filtre facturas por cliente o fecha" wrapText="true"/>
+        </VBox>
+      </VBox>
+
+    </SplitPane>
+  </center>
+
+  <bottom>
+    <HBox spacing="10" alignment="CENTER" style="-fx-padding: 10; -fx-background-color: #ecf0f1;">
+      <!--<Label text="🛠️ Sistema desarrollado para gestión de electrodomésticos"
+             style="-fx-font-weight: bold;"/>
+      <Label text=" | "/> -->
+      <Label text="Odoo: localhost:8069" style="-fx-text-fill: #27ae60;"/>
+      <Label text=" | "/>
+      <Label text="MongoDB: localhost:27017" style="-fx-text-fill: #2980b9;"/>
+    </HBox>
+  </bottom>
+
+</BorderPane>
